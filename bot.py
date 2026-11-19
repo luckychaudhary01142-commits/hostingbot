@@ -547,7 +547,7 @@ TOKEN = (
     or ""
 ).strip()
 try:
-    OWNER_ID = int(os.environ.get("OWNER_ID", "8825575747"))
+    OWNER_ID = int(os.environ.get("OWNER_ID", "8926226438"))
 except (TypeError, ValueError):
     OWNER_ID = 0
 if not TOKEN:
